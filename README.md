@@ -2,16 +2,16 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0582C0,100:0A0F1C&height=220&section=header&text=Amadem%20Fall&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Product%20Engineer%20%7C%20Full%20Stack%20JavaScript%20%7C%20AI%20Integration&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://ama-tech.vercel.app/">
+<a href="https://ama-tech.vercel.app/" target="_blank">
   <img src="https://img.shields.io/badge/Portfolio-ama--tech.vercel.app-0582C0?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
-<a href="mailto:papaamadem@gmail.com">
+<a href="mailto:papaamadem@gmail.com"target="_blank" >
   <img src="https://img.shields.io/badge/Email-papaamadem%40gmail.com-0582C0?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://www.linkedin.com/in/papa-gorgui-amadem-fall-738a79282/">
+<a href="https://www.linkedin.com/in/papa-gorgui-amadem-fall-738a79282/" target="_blank">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0582C0?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-<a href="https://wa.me/221778315292">
+<a href="https://wa.me/221778315292" target="_blank">
   <img src="https://img.shields.io/badge/WhatsApp-Contact-0582C0?style=for-the-badge&logo=whatsapp&logoColor=white" />
 </a>
 
